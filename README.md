@@ -1,70 +1,40 @@
- 
-### Hi There 👋 I'm Felipe Morais 
-[My Website](https://felipemorais.info/)
+# Felipe Andrade de Morais
 
-## :nerd_face: I'm Full Stack Developer
+**Senior Full Stack Engineer & AI Application Engineering**
+TypeScript, Node.js, React, Python, PHP, AI Agents, MCP & Production APIs
 
-<div> 
-  - 🔭 I’m currently working with PHP Development using Laravel, Symfony and CakePHP...<br>
-  - :seedling: I’m currently learning software architecture...<br>
-  - :zap: Fun Fact: I like to program songs, yes it is possible, you can program songs using Chuck language 
-...
-</div>
+[Website](https://felipemorais.info/) · [LinkedIn](https://www.linkedin.com/in/felipeandradedemorais/) · Joacaba, SC, Brazil (Remote Worldwide)
 
-<br>
+---
 
-<div>
-  <a href="https://github.com/felipeandrademorais">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=felipeandrademorais&show_icons=true&theme=gotham&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipeandrademorais&layout=compact&langs_count=7&theme=gotham"/>
-</div>
+## About
 
-<br>
-  
-## My Skills 
-<p align="left"> 
-   <a href="https://www.w3schools.com/css/" target="_blank"> 
-     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a>  
-  <a href="https://git-scm.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.linux.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://sass-lang.com" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> 
-  </a>
-  <a href="https://laravel.com/" target="_blank"> 
-    <img height="40" width="40" src="https://www.vectorlogo.zone/logos/laravel/laravel-icon.svg" /> 
-  </a> 
-  <a href="https://wordpress.com/pt-br/" target="_blank"> 
-    <img height="40" width="40" src="https://www.vectorlogo.zone/logos/wordpress/wordpress-tile.svg" /> 
-  </a> 
-  <a href="https://www.docker.com/" target="_blank"> 
-    <img height="40" width="40" src="https://www.vectorlogo.zone/logos/docker/docker-tile.svg" /> 
-  </a> 
-</p>  
+Computer Engineer building production web systems, APIs, mobile apps, and applied AI workflows. Over the past decade I have delivered full-stack software across **TypeScript/Node.js, React, Python, PHP (Laravel/Symfony), PostgreSQL, and SwiftUI**, with recent focus on **stateful AI agents, Model Context Protocol (MCP) tooling, multi-provider LLM resilience, and contract-first system design**.
 
-<br>
-  
-## Get in touch:
-<div>
-  <a href="https://www.linkedin.com/in/felipeandradedemorais/"> 
-    <img height="40" width="auto" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
-  </a>
-  <a href="https://felipemorais.info/"> 
-    <img height="40" width="auto" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" />
-  </a>
-</div>
+---
 
-  
+## Featured Public Projects
+
+| Project | Stack | Highlights |
+|---|---|---|
+| **[agent-harness](https://github.com/felipeandrademorais/agent-harness)** | Python, LangGraph, LiteLLM, MCP, PostgreSQL, Telegram, Docker | Stateful multi-agent runtime with `StateGraph`, human-in-the-loop sandbox interrupts, dynamic sub-agent spawning, OS daemon CLI (`systemd`/`launchd`), and 133 automated tests. |
+| **[chatbot](https://github.com/felipeandrademorais/chatbot)** | TypeScript, Fastify 5, BullMQ/Redis, PostgreSQL, Ollama, Docker, OpenAPI | Contract-first multi-service monorepo (`gateway`, `orchestrator`, `worker`, `web`) with local-first Ollama inference, tool sandboxing, Trivy/SonarQube DevSecOps gates, and contract/integration/security suites. |
+| **[lavo](https://github.com/felipeandrademorais/lavo)** | TypeScript, Expo (React Native), Vision LLMs, Supabase, Jest | Garment-care mobile app using a hybrid architecture: multi-provider Vision AI failover (`Gemini`, `Groq`, `GitHub Models`) with adaptive cooldowns paired with a deterministic 24-symbol care engine. |
+| **[mcp-server-example](https://github.com/felipeandrademorais/mcp-server-example)** | TypeScript, MCP SDK, Zod, Google Calendar API | Working Model Context Protocol (MCP) stdio server integrating Google Calendar with strict Zod input validation and presentation slides. |
+| **[obs-scheduller-app](https://github.com/felipeandrademorais/obs-scheduller-app)** | TypeScript, Electron, React, `obs-websocket-js` | Open-source desktop automation app for scheduling OBS live stream starts, scene switches, and stops, with GitHub Actions CI and CodeQL analysis. |
+
+---
+
+## Core Technical Stack
+
+- **AI & Agentic Systems:** LangGraph, LangChain, Model Context Protocol (MCP), LiteLLM, Ollama (local-first), Multi-Provider Vision/LLM Failover, Tool Sandboxing, Human-in-the-Loop Workflows
+- **Backend & Data:** TypeScript, Node.js (NestJS, Fastify, Express), Python, PHP (Laravel, Symfony), PostgreSQL (Prisma, `asyncpg`, RLS/RPCs), Redis, BullMQ, REST/OpenAPI, WebSockets
+- **Frontend & Mobile:** React, Next.js, Vite, Tailwind CSS, Zustand, TanStack Query, React Native / Expo, SwiftUI (iOS & watchOS)
+- **Engineering & Quality:** Docker / Docker Compose, GitHub Actions CI, Vitest, Pytest, Jest, Zod, Static Analysis (ESLint, Ruff, SonarQube, Trivy)
+
+---
+
+## Let's Connect
+
+- **LinkedIn:** [linkedin.com/in/felipeandradedemorais](https://www.linkedin.com/in/felipeandradedemorais/)
+- **Website:** [felipemorais.info](https://felipemorais.info/)
